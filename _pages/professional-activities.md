@@ -24,6 +24,8 @@ nav_order: 6
 
 - **Computer Graphics**, Lecturer — Fall 2019–Summer 2021
 - **Discrete Mathematics**, Lecturer — Spring 2021, Summer 2021
+- **Data Structures**, Lecturer - Fall 2019
+- **Algorithms**, Lecturer - Spring 2020
 
 #### Reviewer (Conferences)
 
@@ -31,5 +33,5 @@ nav_order: 6
 
 #### Reviewer (Other)
 
-- **USENIX Security Symposium**, Artifact Evaluation Committee — 2026
+- **USENIX Security Symposium**, Artifact Evaluation Committee — 2026, 2027
 - **IEEE Symposium on Security and Privacy**, Poster Committee — 2026
