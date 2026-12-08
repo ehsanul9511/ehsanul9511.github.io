@@ -29,6 +29,7 @@ nav_order: 6
 
 #### Reviewer (Conferences)
 
+- **USENIX Security Symposium**, Program Committee — 2027
 - **IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)**, Program Committee — 2027
 
 #### Reviewer (Other)
