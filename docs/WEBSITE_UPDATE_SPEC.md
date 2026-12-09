@@ -39,18 +39,18 @@ Follow these instructions literally.
 
 When encountering an ambiguity, follow this decision table.
 
-| Situation | Required action |
-|---|---|
-| Existing implementation differs from an assumed filename | Locate the equivalent implementation and report the actual path. |
-| Existing theme provides the requested functionality through configuration | Use the configuration option. |
-| A requested change requires modification of an unspecified shared layout | Report it before modifying that layout. |
-| Multiple valid implementation approaches produce materially different results | Ask me to choose. |
-| Requested academic information is missing | Leave that item unchanged and report it. |
-| Existing academic information conflicts with supplied instructions | Report both versions and request clarification. |
-| An external publication link cannot be verified | Do not add the link. |
-| A requested change would break existing functionality | Do not implement that change. Report the conflict. |
-| A validation tool is unavailable | Report that the corresponding validation was not performed. |
-| An unrelated issue is discovered | Report it separately without fixing it. |
+| Situation                                                                     | Required action                                                  |
+| ----------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| Existing implementation differs from an assumed filename                      | Locate the equivalent implementation and report the actual path. |
+| Existing theme provides the requested functionality through configuration     | Use the configuration option.                                    |
+| A requested change requires modification of an unspecified shared layout      | Report it before modifying that layout.                          |
+| Multiple valid implementation approaches produce materially different results | Ask me to choose.                                                |
+| Requested academic information is missing                                     | Leave that item unchanged and report it.                         |
+| Existing academic information conflicts with supplied instructions            | Report both versions and request clarification.                  |
+| An external publication link cannot be verified                               | Do not add the link.                                             |
+| A requested change would break existing functionality                         | Do not implement that change. Report the conflict.               |
+| A validation tool is unavailable                                              | Report that the corresponding validation was not performed.      |
+| An unrelated issue is discovered                                              | Report it separately without fixing it.                          |
 
 Continue independently with unaffected authorized tasks.
 
@@ -133,12 +133,12 @@ Apply hyperlinks to the exact substrings below.
 
 Do not modify the surrounding sentence.
 
-| Exact anchor text | Destination |
-|---|---|
-| `Dr. Shagufta Mehnaz` | Existing verified advisor homepage URL from repository |
-| `differences in vulnerability across demographic groups` | `https://www.usenix.org/conference/usenixsecurity25/presentation/kabir` |
-| `vulnerability of individual training records` | `https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_kabir.pdf` |
-| `FLShield` | `https://doi.org/10.1109/SP54263.2024.00141` |
+| Exact anchor text                                        | Destination                                                                              |
+| -------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `Dr. Shagufta Mehnaz`                                    | Existing verified advisor homepage URL from repository                                   |
+| `differences in vulnerability across demographic groups` | `https://www.usenix.org/conference/usenixsecurity25/presentation/kabir`                  |
+| `vulnerability of individual training records`           | `https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_kabir.pdf` |
+| `FLShield`                                               | `https://doi.org/10.1109/SP54263.2024.00141`                                             |
 
 If the repository does not contain a verified advisor URL, leave the advisor's name as plain text and report the missing URL.
 
@@ -233,12 +233,12 @@ Display the following text links in this exact order:
 
 ### Destinations
 
-| Label | URL |
-|---|---|
-| CV | `/assets/pdf/EhsanulKabir_CV.pdf` |
+| Label          | URL                                                      |
+| -------------- | -------------------------------------------------------- |
+| CV             | `/assets/pdf/EhsanulKabir_CV.pdf`                        |
 | Google Scholar | `https://scholar.google.com/citations?user=5cexah0AAAAJ` |
-| GitHub | `https://github.com/ehsanul9511` |
-| Email | `mailto:ekabir@psu.edu` |
+| GitHub         | `https://github.com/ehsanul9511`                         |
+| Email          | `mailto:ekabir@psu.edu`                                  |
 
 Use existing configured values where they resolve to the same destinations.
 
@@ -286,15 +286,15 @@ Do not add Research Statement or Teaching Statement links.
 
 The final homepage order must be:
 
-| Position | Component |
-|---:|---|
-| 1 | Name |
-| 2 | Academic subtitle |
-| 3 | Job market announcement |
-| 4 | Academic contact links |
-| 5 | Profile photograph and biography |
-| 6 | Selected Publications |
-| 7 | Recent News |
+| Position | Component                        |
+| -------: | -------------------------------- |
+|        1 | Name                             |
+|        2 | Academic subtitle                |
+|        3 | Job market announcement          |
+|        4 | Academic contact links           |
+|        5 | Profile photograph and biography |
+|        6 | Selected Publications            |
+|        7 | Recent News                      |
 
 Move the existing selected publications rendering block above the existing news rendering block.
 
@@ -372,10 +372,10 @@ After implementing H01–H06:
 Display exactly the following three papers on the homepage.
 
 | Order | Existing bibliography key |
-|---:|---|
-| 1 | `kabir2026estimate` |
-| 2 | `kabir2025disparate` |
-| 3 | `kabir2024flshield` |
+| ----: | ------------------------- |
+|     1 | `kabir2026estimate`       |
+|     2 | `kabir2025disparate`      |
+|     3 | `kabir2024flshield`       |
 
 Verify the keys before modifying them.
 
@@ -555,12 +555,12 @@ Apply only the explicitly listed resources below. Do not look for or add other r
 
 Inspect the following entries and add the corresponding resource only if it is missing.
 
-| Bibliography key | Resource | Exact URL |
-|---|---|---|
-| `kabir2026estimate` | PDF | `https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_kabir.pdf` |
-| `kabir2025disparate` | Conference page | `https://www.usenix.org/conference/usenixsecurity25/presentation/kabir` |
-| `kabir2024flshield` | DOI | `10.1109/SP54263.2024.00141` |
-| `mehnaz2022are` | Conference page | `https://www.usenix.org/conference/usenixsecurity22/presentation/mehnaz` |
+| Bibliography key     | Resource        | Exact URL                                                                                |
+| -------------------- | --------------- | ---------------------------------------------------------------------------------------- |
+| `kabir2026estimate`  | PDF             | `https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_kabir.pdf` |
+| `kabir2025disparate` | Conference page | `https://www.usenix.org/conference/usenixsecurity25/presentation/kabir`                  |
+| `kabir2024flshield`  | DOI             | `10.1109/SP54263.2024.00141`                                                             |
+| `mehnaz2022are`      | Conference page | `https://www.usenix.org/conference/usenixsecurity22/presentation/mehnaz`                 |
 
 Use the existing field names and resource-rendering conventions.
 
@@ -594,14 +594,14 @@ Review the diff and validate the publication changes on the deployed revision af
 
 Use this exact navigation order and capitalization.
 
-| Order | Label | Destination |
-|---:|---|---|
-| 1 | About | `/` |
-| 2 | Publications | `/publications/` |
-| 3 | Teaching | `/teaching/` |
-| 4 | Service | `/service/` |
-| 5 | CV | `/cv/` |
-| 6 | Personal | `/misc/` |
+| Order | Label        | Destination      |
+| ----: | ------------ | ---------------- |
+|     1 | About        | `/`              |
+|     2 | Publications | `/publications/` |
+|     3 | Teaching     | `/teaching/`     |
+|     4 | Service      | `/service/`      |
+|     5 | CV           | `/cv/`           |
+|     6 | Personal     | `/misc/`         |
 
 Preserve the existing CV page and its URL.
 
@@ -678,7 +678,7 @@ Use the following content.
 
 ### Backdoor Attacks in Machine Learning
 
-*Computer Security, Pennsylvania State University*
+_Computer Security, Pennsylvania State University_
 
 I designed a graduate-level course project on backdoor attacks in machine learning. Students implemented attacks using different triggers and investigated patterns in the sensitivity of backdoored models. The project combined implementation with open-ended investigation, encouraging students to formulate hypotheses based on their experimental observations.
 ```
@@ -801,13 +801,13 @@ Outside of research, I enjoy photography, particularly when the weather is warm.
 
 Apply only these specific caption replacements.
 
-| Find | Replace |
-|---|---|
-| `Heavy cropped image` | `Heavily cropped image` |
+| Find                        | Replace                       |
+| --------------------------- | ----------------------------- |
+| `Heavy cropped image`       | `Heavily cropped image`       |
 | `captured with Sony A7 III` | `captured with a Sony A7 III` |
-| `Cracker Barrell` | `Cracker Barrel` |
-| `at Spring 2024` | `in spring 2024` |
-| `sitting in the bench` | `sitting on the bench` |
+| `Cracker Barrell`           | `Cracker Barrel`              |
+| `at Spring 2024`            | `in spring 2024`              |
+| `sitting in the bench`      | `sitting on the bench`        |
 
 Replace the final photograph caption with:
 
@@ -897,17 +897,17 @@ Do not run a local build. After the owner pushes, confirm that the existing GitH
 
 Verify every URL below.
 
-| URL | Expected result |
-|---|---|
-| `/` | Updated homepage |
-| `/publications/` | Complete publication list |
-| `/teaching/` | Teaching page |
-| `/service/` | Service page |
-| `/professional-activities/` | Compatibility page |
-| `/cv/` | Existing CV page |
-| `/misc/` | Personal page |
-| `/news/` | Complete news archive |
-| `/assets/pdf/EhsanulKabir_CV.pdf` | Existing CV document |
+| URL                               | Expected result           |
+| --------------------------------- | ------------------------- |
+| `/`                               | Updated homepage          |
+| `/publications/`                  | Complete publication list |
+| `/teaching/`                      | Teaching page             |
+| `/service/`                       | Service page              |
+| `/professional-activities/`       | Compatibility page        |
+| `/cv/`                            | Existing CV page          |
+| `/misc/`                          | Personal page             |
+| `/news/`                          | Complete news archive     |
+| `/assets/pdf/EhsanulKabir_CV.pdf` | Existing CV document      |
 
 Verify that each expected page renders successfully.
 
@@ -947,12 +947,12 @@ Mark unperformed checks as **NOT VERIFIED**, never PASS.
 
 Inspect these viewport sizes.
 
-| Viewport | Light | Dark |
-|---|---|---|
-| 375 × 812 | Required | Required |
-| 390 × 844 | Required | Required |
-| 768 × 1024 | Required | Required |
-| 1366 × 768 | Required | Required |
+| Viewport    | Light    | Dark     |
+| ----------- | -------- | -------- |
+| 375 × 812   | Required | Required |
+| 390 × 844   | Required | Required |
+| 768 × 1024  | Required | Required |
+| 1366 × 768  | Required | Required |
 | 1920 × 1080 | Required | Required |
 
 Check for:
@@ -1008,28 +1008,28 @@ Return a final report using the following structure.
 
 ## 1. Requirement status
 
-| ID | Requirement | Status | Files modified | Verification |
-|---|---|---|---|---|
-| H01 | Biography | | | |
-| H02 | Research hyperlinks | | | |
-| H03 | Job market announcement | | | |
-| H04 | Academic links | | | |
-| H05 | Homepage ordering | | | |
-| H06 | News limit | | | |
-| P01 | Selected publications | | | |
-| P02 | Author visibility | | | |
-| P03 | Citation badges | | | |
-| P04 | Publication summaries | | | |
-| P05 | Publication resources | | | |
-| N01 | Navigation | | | |
-| T01 | Teaching page | | | |
-| S01 | Service page | | | |
-| N02 | Legacy URL preservation | | | |
-| M01 | Personal page | | | |
-| A01 | Alternative text | | | |
-| A02 | Search metadata | | | |
-| V01 | Regression testing | | | |
-| V02 | Git review | | | |
+| ID  | Requirement             | Status | Files modified | Verification |
+| --- | ----------------------- | ------ | -------------- | ------------ |
+| H01 | Biography               |        |                |              |
+| H02 | Research hyperlinks     |        |                |              |
+| H03 | Job market announcement |        |                |              |
+| H04 | Academic links          |        |                |              |
+| H05 | Homepage ordering       |        |                |              |
+| H06 | News limit              |        |                |              |
+| P01 | Selected publications   |        |                |              |
+| P02 | Author visibility       |        |                |              |
+| P03 | Citation badges         |        |                |              |
+| P04 | Publication summaries   |        |                |              |
+| P05 | Publication resources   |        |                |              |
+| N01 | Navigation              |        |                |              |
+| T01 | Teaching page           |        |                |              |
+| S01 | Service page            |        |                |              |
+| N02 | Legacy URL preservation |        |                |              |
+| M01 | Personal page           |        |                |              |
+| A01 | Alternative text        |        |                |              |
+| A02 | Search metadata         |        |                |              |
+| V01 | Regression testing      |        |                |              |
+| V02 | Git review              |        |                |              |
 
 Use only the following status values:
 
