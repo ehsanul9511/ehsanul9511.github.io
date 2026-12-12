@@ -1,12 +1,12 @@
 ---
 layout: page
 permalink: /misc/
-title: misc
+title: Personal
 nav: true
-nav_order: 7
+nav_order: 6
 ---
 
-AFK, I enjoy photography, mostly in warm weather. I also enjoy playing chess from time to time although I am not any good at it. Some samples of my photography:
+Outside of research, I enjoy photography, particularly when the weather is warm. I also enjoy playing chess from time to time, although I am still working on my game. Here are a few samples of my photography.
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
@@ -23,7 +23,7 @@ AFK, I enjoy photography, mostly in warm weather. I also enjoy playing chess fro
     </div>
 </div>
 <div class="caption">
-    Heavy cropped image of a dandelion captured with Sony A7 III and the vintage Vivitar lens. Focus peaking in mirrorless is so handy for these vintage lenses.
+    Heavily cropped image of a dandelion captured with a Sony A7 III and the vintage Vivitar lens. Focus peaking in mirrorless is so handy for these vintage lenses.
 </div>
 
 <div class="row mt-3">
@@ -32,7 +32,7 @@ AFK, I enjoy photography, mostly in warm weather. I also enjoy playing chess fro
     </div>
 </div>
 <div class="caption">
-    Taken at Cracker Barrell of State College, Pennsylvania sometime in Fall 2023. Used a Tamron 28-75mm f/2.8 for this one.
+    Taken at Cracker Barrel of State College, Pennsylvania sometime in Fall 2023. Used a Tamron 28-75mm f/2.8 for this one.
 </div>
 
 <div class="row mt-3">
@@ -50,5 +50,5 @@ AFK, I enjoy photography, mostly in warm weather. I also enjoy playing chess fro
     </div>
 </div>
 <div class="caption">
-    State College, Pennsylvania at Spring 2024. That is my lovely wife sitting in the bench who is the model in more than 90% of my photos
+    State College, Pennsylvania, spring 2024. That is my lovely wife sitting on the bench. She is also the model in more than 90% of my photographs.
 </div>
