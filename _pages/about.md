@@ -6,7 +6,7 @@ subtitle: Ph.D. Candidate in Computer Science and Engineering, Pennsylvania Stat
 
 job_market:
   enabled: true
-  message: "I am on the academic job market for tenure-track faculty positions starting in Fall 2027."
+  message: "I am on the academic job market for Fall 2027."
 
 profile:
   align: right
@@ -14,7 +14,7 @@ profile:
   image_circular: false
 
 selected_papers: true
-social: false
+social: true
 
 announcements:
   enabled: true

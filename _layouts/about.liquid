@@ -12,20 +12,6 @@ layout: default
       {% endif %}
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
-    {% if page.job_market and page.job_market.enabled and page.job_market.message != blank %}
-      <p class="font-weight-bold mb-2" style="color: var(--global-theme-color);">{{ page.job_market.message }}</p>
-    {% endif %}
-    {% if site.data.socials %}
-      <p class="mb-3" style="text-align: left;">
-        <a href="{{ site.data.socials.cv_pdf | relative_url }}">CV</a>
-        &middot;
-        <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" style="white-space: nowrap;">Google Scholar</a>
-        &middot;
-        <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a>
-        &middot;
-        <a href="mailto:{{ site.data.socials.email }}">Email</a>
-      </p>
-    {% endif %}
   </header>
 
   <article>
@@ -53,6 +39,10 @@ layout: default
     {% endif %}
 
     <div class="clearfix">{{ content }}</div>
+
+    {% if page.job_market and page.job_market.enabled and page.job_market.message != blank %}
+      <p style="color: var(--global-theme-color);">{{ page.job_market.message }}</p>
+    {% endif %}
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
