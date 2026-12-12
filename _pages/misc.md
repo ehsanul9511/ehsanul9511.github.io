@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /misc/
-title: Personal
+title: Misc
 nav: true
 nav_order: 6
 ---
